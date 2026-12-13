@@ -16,7 +16,7 @@ nav{display:flex;gap:25px;flex-wrap:wrap}
 nav a{font-size:.91rem;color:#43546a}
 .hero{background:#eef4fa;border-bottom:1px solid #e1e6eb}
 .hero-inner{padding:90px 0 100px}
-.eyebrow{color:#4775a6;font-weight:700;font-size:.88rem;margin:0 0 17px}
+.eyebrow{color:#3d6a9b;font-weight:700;font-size:.88rem;margin:0 0 17px}
 h1,h2,h3,p{margin-top:0}
 .hero h1{font-size:clamp(2.5rem,5vw,3.65rem);line-height:1.28;letter-spacing:-.045em;margin-bottom:24px}
 .hero-description{max-width:620px;font-size:1.09rem;color:#46586b;word-break:keep-all}
